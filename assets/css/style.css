@@ -426,7 +426,7 @@ strong.gold {
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  padding-block: clamp(3.5rem, 8vw, 7.5rem) clamp(3.25rem, 6.5vw, 5.5rem);
+  padding-block: clamp(3.5rem, 8vw, 7.5rem) clamp(2.25rem, 4vw, 3.5rem);
   background-color: var(--color-bg);
 }
 
@@ -559,6 +559,7 @@ strong.gold {
 
 .manifesto__inner {
   text-align: center;
+  margin-top: clamp(2.25rem, 4vw, 3.5rem);
 }
 
 .manifesto .eyebrow {
@@ -586,6 +587,10 @@ strong.gold {
   color: var(--color-text);
 }
 
+.manifesto {
+  padding-block: 0 clamp(2.25rem, 4vw, 3.5rem);
+}
+
 .manifesto strong.gold {
   font-weight: 700;
 }
@@ -593,6 +598,18 @@ strong.gold {
 /* ==========================================================================
    07. Accueil — Engagements
    ========================================================================== */
+
+.engagements {
+  padding-block: 0 clamp(2.25rem, 4vw, 3.5rem);
+}
+
+.doors {
+  padding-block: 0 clamp(2.25rem, 4vw, 3.5rem);
+}
+
+.section-head--spacer {
+  margin-bottom: clamp(2.25rem, 4vw, 3.5rem);
+}
 
 .card-grid {
   display: grid;
@@ -812,19 +829,23 @@ strong.gold {
 
 .signature {
   overflow: hidden;
+  padding-block: 0 clamp(2.25rem, 4vw, 3.5rem);
 }
 
 .signature__inner {
   text-align: center;
+  margin-top: clamp(2.25rem, 4vw, 3.5rem);
 }
 
 .signature__quote {
+  max-width: 62ch;
+  margin-inline: auto;
   color: var(--color-heading);
   font-family: var(--font-display);
-  font-size: clamp(1.45rem, 3.25vw, 2.55rem);
+  font-size: clamp(1.25rem, 2.2vw, 1.75rem);
   font-style: italic;
   font-weight: 700;
-  line-height: 1.4;
+  line-height: 1.55;
   letter-spacing: -0.012em;
   text-wrap: pretty;
 }
