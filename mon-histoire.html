@@ -1,0 +1,2103 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- SEO -->
+    <title>Mon histoire — La vérité sur mes pertes totales | Fortune Horizon</title>
+<link rel="icon" type="image/png" href="assets/logo.png">
+<meta
+      name="description"
+content="Quatre ans et demi de trading, deux track records MyFxBook publics à -99,8 %. Ce que j’ai perdu, pourquoi je le montre, et ce que ça vous évite."
+    />
+    <meta name="theme-color" content="#14171C" />
+
+    <!-- Open Graph -->
+    <meta
+      property="og:title"
+      content="Mon histoire — La vérité sur mes pertes totales | Fortune Horizon"
+    />
+    <meta
+property="og:description"
+      content="Quatre ans et demi de trading, deux track records MyFxBook publics à -99,8 %. Ce que j’ai perdu, pourquoi je le montre, et ce que ça vous évite."
+    />
+    <meta property="og:image" content="#" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content="Fortune Horizon" />
+
+    <!-- TODO : remplacer ce favicon vide par le favicon définitif. -->
+    <link rel="icon" href="data:," />
+
+    <!-- Polices Google Fonts : Playfair Display (titres) + Inter (corps) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      crossorigin
+      href="https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgA.woff2"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,700;0,800;1,700&amp;display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ====================================================================
+         STYLES AUTONOMES DE LA PAGE
+         La page est autoportante : aucun lien vers assets/css/style.css.
+         Les tokens de la charte sont définis dans :root ci-dessous.
+         ==================================================================== -->
+    <style>
+      /* ====================================================================
+         01. Design tokens
+         ==================================================================== */
+      :root {
+        --fond-principal: #14171C;
+        --fond-cartes: #1C2129;
+        --texte-courant: #D6DAE1;
+        --titres-blanc: #F5F1E8;
+        --or: #F5A623;
+        --or-profond: #E8912D;
+        --or-solaire-gradient: linear-gradient(135deg, #F5A623, #FF6B1A);
+
+        /* Déclinaisons internes de la charte */
+        --texte-secondaire: #A7AFBD;
+        --bordure: rgba(214, 218, 225, 0.1);
+        --bordure-forte: rgba(214, 218, 225, 0.3);
+        --or-transparent: rgba(232, 145, 45, 0);
+        --or-arc: rgba(232, 145, 45, 0.14);
+        --fond-entete: rgba(20, 23, 28, 0.92);
+        --fond-entete-flou: rgba(20, 23, 28, 0.82);
+        --degrade-regle: linear-gradient(
+          90deg,
+          var(--or-transparent) 0%,
+          var(--or-profond) 14%,
+          var(--or-profond) 86%,
+          var(--or-transparent) 100%
+        );
+        --degrade-filet: linear-gradient(
+          90deg,
+          var(--or),
+          var(--or-profond)
+        );
+        --degrade-halo: radial-gradient(
+          circle,
+          rgba(245, 166, 35, 0.12) 0%,
+          rgba(232, 145, 45, 0.045) 36%,
+          rgba(232, 145, 45, 0) 68%
+        );
+
+        /* Typographies */
+        --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
+        --font-body: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", sans-serif;
+
+        /* Mise en page et transitions */
+        --container-max: 74rem;
+        --gutter: clamp(1.25rem, 5vw, 2.5rem);
+        --radius: 4px;
+        --ease-out: cubic-bezier(0.22, 0.61, 0.36, 1);
+        --transition-fast: 180ms var(--ease-out);
+        --transition-base: 300ms var(--ease-out);
+      }
+
+      /* ====================================================================
+         02. Reset et bases
+         ==================================================================== */
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        -webkit-text-size-adjust: 100%;
+        scroll-behavior: smooth;
+        scroll-padding-top: 6rem;
+      }
+
+      body {
+        min-width: 20rem;
+        margin: 0;
+        overflow-x: hidden;
+        background-color: var(--fond-principal);
+        color: var(--texte-courant);
+        font-family: var(--font-body);
+        font-size: 1rem;
+        font-weight: 400;
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        text-rendering: optimizeLegibility;
+      }
+
+      h1,
+      h2,
+      h3 {
+        margin: 0;
+        color: var(--titres-blanc);
+        font-family: var(--font-display);
+        font-weight: 700;
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+        text-wrap: balance;
+      }
+
+      h1,
+      h2 {
+        color: var(--titres-blanc);
+      }
+
+      p {
+        margin: 0;
+      }
+
+      ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      img {
+        width: auto;
+        max-width: 100%;
+        height: auto;
+      }
+
+      strong {
+        color: var(--titres-blanc);
+        font-weight: 600;
+      }
+
+      ::selection {
+        background-color: var(--or);
+        color: var(--fond-principal);
+      }
+
+      :focus-visible {
+        outline: 2px solid var(--or);
+        outline-offset: 4px;
+      }
+
+      .container {
+        width: 100%;
+        max-width: var(--container-max);
+        margin-inline: auto;
+        padding-inline: var(--gutter);
+      }
+
+      /* ====================================================================
+         03. En-tête
+         ==================================================================== */
+      body > header {
+        position: relative;
+        z-index: 50;
+        border-bottom: 1px solid var(--bordure);
+        background-color: var(--fond-entete);
+      }
+
+      @supports (
+        (backdrop-filter: blur(1rem)) or (-webkit-backdrop-filter: blur(1rem))
+      ) {
+        body > header {
+          background-color: var(--fond-entete-flou);
+          -webkit-backdrop-filter: blur(0.9rem);
+          backdrop-filter: blur(0.9rem);
+        }
+      }
+
+      body > header .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.25rem;
+        padding-block: 0.55rem 0.45rem;
+      }
+
+      .logo {
+        display: inline-flex;
+        align-items: center;
+        max-width: 100%;
+        min-height: 44px;
+        padding-block: 0.25rem;
+        color: var(--titres-blanc);
+        font-family: var(--font-display);
+        font-size: 0.98rem;
+        font-weight: 700;
+        line-height: 1.2;
+        letter-spacing: 0.15em;
+        text-decoration: none;
+white-space: nowrap;
+        transition: color var(--transition-fast);
+      }
+
+      .logo img {
+        height: 28px;
+        width: auto;
+        display: block;
+        margin-right: 0.5rem;
+      }
+
+      .logo:hover {
+        color: var(--or);
+      }
+
+      body > header nav {
+        width: 100%;
+      }
+
+      body > header nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        column-gap: clamp(0.55rem, 2.2vw, 1.15rem);
+      }
+
+      body > header nav a {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 0.35rem 0.1rem;
+        color: var(--texte-secondaire);
+        font-size: 0.68rem;
+        font-weight: 500;
+        line-height: 1.4;
+        letter-spacing: 0.1em;
+        text-decoration: none;
+        text-transform: uppercase;
+        transition: color var(--transition-fast);
+      }
+
+      body > header nav a::after {
+        content: "";
+        position: absolute;
+        right: 0.1rem;
+        bottom: 0.55rem;
+        left: 0.1rem;
+        height: 1px;
+        background-color: var(--or);
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform var(--transition-base);
+      }
+
+      body > header nav a:hover,
+      body > header nav a:focus-visible,
+      body > header nav a.active {
+        color: var(--titres-blanc);
+      }
+
+      body > header nav a:hover::after,
+      body > header nav a:focus-visible::after,
+      body > header nav a.active::after {
+        transform: scaleX(1);
+      }
+
+      @media (min-width: 56rem) {
+        body > header {
+          position: sticky;
+          top: 0;
+        }
+
+        body > header .container {
+          flex-direction: row;
+          justify-content: space-between;
+          gap: 2rem;
+          padding-block: 0.75rem;
+        }
+
+        .logo {
+          font-size: 1.08rem;
+          letter-spacing: 0.17em;
+        }
+
+        body > header nav {
+          width: auto;
+        }
+
+        body > header nav ul {
+          flex-wrap: nowrap;
+          column-gap: clamp(1.5rem, 2.8vw, 2.5rem);
+        }
+
+        body > header nav a {
+          font-size: 0.7rem;
+          letter-spacing: 0.12em;
+        }
+      }
+
+      /* ====================================================================
+         04. Contenu principal — fond, halo et hero
+         ==================================================================== */
+      .content-page {
+        position: relative;
+        isolation: isolate;
+        overflow: hidden;
+        background-color: var(--fond-principal);
+      }
+
+      /* Halo solaire très discret, en arrière-plan */
+      .content-page::before {
+        content: "";
+        position: absolute;
+        top: -25rem;
+        right: -20rem;
+        z-index: 0;
+        width: min(60rem, 140vw);
+        aspect-ratio: 1;
+        border-radius: 50%;
+        background: var(--degrade-halo);
+        pointer-events: none;
+      }
+
+      /* Arc de cercle filant, motif « horizon » */
+      .content-page::after {
+        content: "";
+        position: absolute;
+        top: clamp(-22rem, -20vw, -9rem);
+        right: clamp(-28rem, -28vw, -11rem);
+        z-index: 0;
+        width: clamp(26rem, 60vw, 54rem);
+        aspect-ratio: 1;
+        border: 1px solid var(--or-arc);
+        border-radius: 50%;
+        pointer-events: none;
+      }
+
+      .content-page > .container,
+      .cta-final {
+        position: relative;
+        z-index: 1;
+      }
+
+      .story-hero {
+        padding-block: clamp(3.75rem, 8.5vw, 7.5rem) clamp(3rem, 6vw, 5rem);
+      }
+
+      .story-hero h1 {
+        color: var(--titres-blanc);
+        font-size: clamp(3.2rem, 11vw, 8.25rem);
+        font-weight: 700;
+        line-height: 0.95;
+        letter-spacing: -0.042em;
+      }
+
+      .story-hero h1 em {
+        font-style: italic;
+        font-weight: 700;
+      }
+
+      .story-hero__lead {
+        position: relative;
+        max-width: 50rem;
+        margin-top: clamp(2.25rem, 5vw, 3.5rem);
+        padding-left: clamp(1.1rem, 2.5vw, 1.75rem);
+        color: var(--texte-courant);
+        font-size: clamp(1.05rem, 1.6vw, 1.25rem);
+        line-height: 1.84;
+        text-wrap: pretty;
+      }
+
+      .story-hero__lead::before {
+        content: "";
+        position: absolute;
+        top: 0.3rem;
+        bottom: 0.3rem;
+        left: 0;
+        width: 1px;
+        background: linear-gradient(
+          180deg,
+          var(--or) 0%,
+          var(--or-transparent) 100%
+        );
+      }
+
+      /* ====================================================================
+         05. Sections éditoriales
+         ==================================================================== */
+      .story-section {
+        position: relative;
+        display: grid;
+        gap: 1.35rem;
+        padding-block: clamp(3.25rem, 7vw, 6rem);
+        border-top: 1px solid var(--bordure);
+      }
+
+      .story-section::before {
+        content: "";
+        position: absolute;
+        top: -1px;
+        right: 0;
+        left: 0;
+        height: 1px;
+        background: var(--degrade-regle);
+        pointer-events: none;
+      }
+
+      .story-section__title {
+        color: var(--titres-blanc);
+        font-size: clamp(2rem, 4vw, 3.25rem);
+        font-weight: 700;
+        line-height: 1.09;
+        letter-spacing: -0.028em;
+      }
+
+      .story-section__title::before {
+        content: "";
+        display: block;
+        width: 2rem;
+        height: 1px;
+        margin-bottom: 1.25rem;
+        background: var(--or-solaire-gradient);
+      }
+
+      .story-section__title em {
+        font-style: italic;
+        font-weight: 700;
+      }
+
+      .story-section__body {
+        min-width: 0;
+        max-width: 49rem;
+      }
+
+      .story-section__body > p {
+        color: var(--texte-courant);
+        font-size: clamp(1.02rem, 1.35vw, 1.14rem);
+        line-height: 1.88;
+        text-wrap: pretty;
+      }
+
+.story-section__body > p + p {
+        margin-top: 1.35rem;
+      }
+
+      /* Citation anti-guru (filet or à gauche) */
+      .story-pullquote {
+        margin: 1.5rem 0 0;
+        padding: 1.15rem 1.35rem;
+        border-left: 3px solid var(--or);
+        border-radius: 0 var(--radius) var(--radius) 0;
+        background-color: var(--fond-cartes);
+        color: var(--titres-blanc);
+        font-family: var(--font-display);
+        font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+        line-height: 1.7;
+        text-wrap: pretty;
+      }
+
+      .story-pullquote p {
+        margin: 0;
+      }
+
+      /* Lettrine éditoriale sur le premier paragraphe de « Du poker au trading » */
+      .story-section:first-of-type
+        .story-section__body
+        > p:first-child::first-letter {
+        float: left;
+        margin: 0.08em 0.12em 0 0;
+        color: var(--titres-blanc);
+        font-family: var(--font-display);
+        font-size: 4em;
+        font-weight: 700;
+        line-height: 0.78;
+      }
+
+      /* ====================================================================
+         06. Track records MyFxBook
+         ==================================================================== */
+      .records {
+        display: grid;
+        gap: 1.25rem;
+        margin-top: 2rem;
+      }
+
+      .record-card {
+        position: relative;
+        min-width: 0;
+        padding: clamp(1.5rem, 3vw, 2.25rem);
+        overflow: hidden;
+        border: 1px solid var(--bordure);
+        border-radius: var(--radius);
+        background-color: var(--fond-cartes);
+      }
+
+      .record-card::before {
+        content: "";
+        position: absolute;
+        inset: 0 0 auto 0;
+        height: 1px;
+        background: var(--degrade-filet);
+      }
+
+      .record-card__title {
+        margin: 0 0 1.15rem;
+        font-size: clamp(1.65rem, 2.6vw, 2.15rem);
+        line-height: 1.15;
+        letter-spacing: -0.022em;
+      }
+
+      .record-card__title a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding-block: 0.35rem;
+        overflow-wrap: anywhere;
+        color: var(--titres-blanc);
+        text-decoration: underline;
+        text-decoration-color: var(--or-profond);
+        text-decoration-thickness: 1px;
+        text-underline-offset: 0.14em;
+        transition:
+          color var(--transition-fast),
+          text-decoration-color var(--transition-fast);
+      }
+
+      .record-card__title a:hover,
+      .record-card__title a:focus-visible {
+        color: var(--or);
+        text-decoration-color: var(--or);
+      }
+
+      .record-stats {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        border-top: 1px solid var(--bordure);
+      }
+
+      .record-stats li {
+        min-width: 0;
+        padding: 0.8rem 0;
+        border-bottom: 1px solid var(--bordure);
+        color: var(--texte-courant);
+        font-size: 0.93rem;
+        line-height: 1.65;
+      }
+
+      .record-stats li:first-child {
+        font-size: 1.02rem;
+      }
+
+      .record-stats strong {
+        color: var(--or);
+        font-weight: 600;
+        white-space: nowrap;
+      }
+
+      .record-card p {
+        color: var(--texte-courant);
+        font-size: 0.98rem;
+        line-height: 1.82;
+        text-wrap: pretty;
+      }
+
+      .record-stats + p {
+        margin-top: 1.5rem;
+      }
+
+      .record-card p + p {
+        margin-top: 1rem;
+      }
+
+      .record-card p strong {
+        color: var(--titres-blanc);
+        font-weight: 600;
+      }
+
+      @media (min-width: 64rem) {
+        .story-section {
+          grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.45fr);
+          align-items: start;
+          gap: clamp(3rem, 7vw, 7rem);
+        }
+
+        .story-section__title {
+          position: sticky;
+          top: 7rem;
+        }
+      }
+
+      @media (min-width: 70rem) {
+        .record-stats {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          column-gap: 1.75rem;
+        }
+
+        .record-stats li:first-child,
+        .record-stats li:last-child {
+          grid-column: 1 / -1;
+        }
+      }
+
+      /* ====================================================================
+         07. CTA final — La lettre
+         ==================================================================== */
+      .cta-final {
+        position: relative;
+        z-index: 1;
+        padding: 3rem 0;
+        background-color: var(--fond-cartes);
+        text-align: center;
+      }
+
+      .cta-final::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        right: 0;
+        left: 0;
+        height: 1px;
+        background: var(--degrade-regle);
+        pointer-events: none;
+      }
+
+      .cta-final h2 {
+        max-width: 48rem;
+        margin-inline: auto;
+        padding-inline: var(--gutter);
+        color: var(--titres-blanc);
+        font-size: clamp(1.9rem, 3.4vw, 2.85rem);
+        line-height: 1.18;
+        letter-spacing: -0.02em;
+      }
+
+      .cta-final p {
+        max-width: 46rem;
+        margin: 1rem auto 0;
+        padding-inline: var(--gutter);
+        color: var(--or);
+        font-size: clamp(1rem, 1.4vw, 1.12rem);
+        line-height: 1.75;
+        text-wrap: balance;
+      }
+
+      #formulaire-mon-histoire {
+        max-width: 34rem;
+        margin-inline: auto;
+        padding-inline: var(--gutter);
+      }
+
+      /* Le conteneur reste sans espace tant qu'aucun formulaire n'y est collé */
+      #formulaire-mon-histoire:has(> *) {
+        margin-top: 1.75rem;
+      }
+
+      /* ====================================================================
+         08. Pied de page
+         ==================================================================== */
+      body > footer {
+        padding-block: clamp(2.75rem, 5vw, 4rem);
+        border-top: 1px solid var(--bordure);
+        background-color: var(--fond-principal);
+      }
+
+      .footer-content {
+        display: grid;
+        gap: 1.1rem;
+      }
+
+      .footer-content p {
+        max-width: 58rem;
+        color: var(--titres-blanc);
+        font-size: 0.88rem;
+        font-weight: 500;
+        line-height: 1.72;
+      }
+
+      .footer-content .disclaimer {
+        color: var(--texte-secondaire);
+        font-size: 0.85rem;
+        font-weight: 400;
+        line-height: 1.75;
+      }
+
+      .footer-links {
+        margin-top: 0.35rem;
+        color: var(--texte-secondaire);
+        font-size: 0.8rem;
+        line-height: 1.75;
+      }
+
+      .footer-links a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding-inline: 0.1rem;
+        color: var(--texte-courant);
+        text-decoration: underline;
+        text-decoration-color: var(--bordure-forte);
+        text-decoration-thickness: 1px;
+        text-underline-offset: 0.25em;
+        transition:
+          color var(--transition-fast),
+          text-decoration-color var(--transition-fast);
+      }
+
+      .footer-links a:hover,
+      .footer-links a:focus-visible {
+        color: var(--or);
+        text-decoration-color: var(--or);
+      }
+
+      /* ====================================================================
+         09. Mouvement réduit
+         ==================================================================== */
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          transition-duration: 0.01ms !important;
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- ====================================================================
+         EN-TÊTE COMMUN
+         ==================================================================== -->
+    <header>
+      <div class="container">
+        <a href="index.html" class="logo">FORTUNE HORIZON <img src="assets/logo.png" alt="Fortune Horizon"></a>
+        <nav>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="commence-ici.html">Commence ici</a></li>
+            <li><a href="mon-histoire.html" class="active">Mon histoire</a></li>
+            <li><a href="la-lettre.html">La lettre</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="content-page">
+      <div class="container">
+        <!-- ==================================================================
+             HERO
+             ================================================================== -->
+        <div class="story-hero">
+          <h1>Mon <em>histoire</em></h1>
+
+<p class="story-hero__lead">
+            Je vais vous raconter mon parcours dans le trading loin des poncifs
+            habituels. Pas les posts Instagram filtrés ni les captures de gains
+            isolés. Juste la réalité brutale, les chiffres, les erreurs
+            coûteuses, et pourquoi j’ai décidé de partager tout ça avec vous.
+          </p>
+        </div>
+
+        <!-- ==================================================================
+             DU POKER AU TRADING
+             ================================================================== -->
+        <section class="story-section" aria-labelledby="titre-poker-trading">
+          <h2 class="story-section__title" id="titre-poker-trading">Du poker <em>au trading</em></h2>
+
+<div class="story-section__body">
+            <p>
+              J’ai commencé par vouloir percer dans le poker, parce que c’est un
+              jeu de probabilités, de variance et de gestion. J’ai monté ma
+              bankroll de 50&nbsp;$ à 500&nbsp;$ avant de tomber à 150&nbsp;$
+              après des bad beats. Puis j’ai arrêté&nbsp;: la variance était
+              trop dure à supporter.
+            </p>
+            <p>
+              Pour vous expliquer&nbsp;: au poker, on peut savoir si la chance
+              était de notre côté grâce au CEV (Chip Expected Value). C’est le
+              gain mathématique attendu sur une main. Vous avez une paire d’as
+              contre Roi-7&nbsp;: vous faites tapis, vous avez environ
+              <strong>88&nbsp;%</strong> de chances de gagner. Sur un pot de
+              100 jetons, que vous gagniez ou perdiez la main, vous avez 88
+              points de CEV. Si vous perdez, vous avez -100 jetons&nbsp;; si
+              vous gagnez, +100.
+            </p>
+            <p>
+              Multipliez ça par 100&nbsp;000 mains et vous obtenez le ratio. Par
+              exemple, 100&nbsp;000 de CEV pour 150&nbsp;000 jetons gagnés&nbsp;:
+              vous avez eu de la chance — le genre de main où un 2-7 bat deux
+              as sur un tapis.
+            </p>
+            <p>
+              Après six mois, j’avais 140&nbsp;000 de CEV pour 74&nbsp;000
+              jetons gagnés. J’étais dans le top 1&nbsp;% des pires probabilités
+              sur les simulations Monte-Carlo.
+            </p>
+            <p>
+              Mais je jouais un format très «&nbsp;dopaminant&nbsp;»&nbsp;: le
+              spin nitro. Jusqu’à six tables en même temps, pendant des heures.
+              Cette discipline acquise à travers le poker m’a poussé vers le
+              trading&nbsp;: levier infini, pas de matériel nécessaire, capital
+              scalable.
+            </p>
+            <p>
+              Le travail à fournir ne se comprime pas. Ce qui varie d’un joueur
+              à l’autre, c’est le bruit rencontré en route — et ça, personne ne
+              le contrôle.
+            </p>
+            <p>
+              Quatre ans et demi que je trade aujourd’hui. Deux mois intensifs
+              de formations vidéo payantes à l’époque — Wyckoff, Order Flow,
+              ICT. Puis j’ai testé des prop firms pendant plusieurs mois.
+              C’était clairement une erreur.
+            </p>
+            <p>
+              Une prop firm plafonne votre drawdown à -10&nbsp;% du compte. Vous
+              ne pouvez donc encaisser que dix pertes pleines&nbsp;; et pour
+              valider un challenge à +10&nbsp;% puis +5&nbsp;% dans un temps
+              limité, vous êtes mécaniquement poussé à risquer bien plus que
+              1&nbsp;% par position. Au bout du compte, vous risquez jusqu’à
+              10&nbsp;% du compte par trade, sur un capital qui n’est pas le
+              vôtre, avec des règles qui ne sont pas les vôtres. Autant le faire
+              avec votre propre argent, sans règles arbitraires.
+            </p>
+            <p>
+              Je suis donc passé en compte propre, avec des petits montants. Une
+              trajectoire banale en apparence. Sauf qu’elle cache quelque chose
+              d’important&nbsp;: personne ne racontait ça honnêtement.
+            </p>
+            <p>
+              Vous lisez ça en cinq minutes, mais c’est facilement trois ans
+              d’erreurs et quelques milliers de dollars de pertes sèches.
+            </p>
+          </div>
+        </section>
+
+        <!-- ==================================================================
+             LES TRACK RECORDS PUBLICS
+             ================================================================== -->
+        <section class="story-section" aria-labelledby="titre-track-records">
+          <h2 class="story-section__title" id="titre-track-records">
+            Les track records publics (et leurs pertes totales)
+          </h2>
+
+<div class="story-section__body">
+            <p>
+              Plutôt que parler abstraitement de
+              «&nbsp;transparence&nbsp;», voici mes comptes réels sur MyFxBook.
+              Ils sont publics. Vous pouvez vérifier chaque chiffre. Je n’ai
+              rien masqué.
+            </p>
+
+            <div class="records">
+              <!-- Track record 1 -->
+              <article class="record-card">
+                <h3 class="record-card__title">
+                  <a
+                    href="https://www.myfxbook.com/members/BoMatt/broke-trillionnaire-v2/12065444"
+                    >Broke to Trillionnaire V2</a
+                  >
+                </h3>
+
+                <ul class="record-stats">
+                  <li><strong>Gain total&nbsp;: -99,84&nbsp;%</strong></li>
+                  <li>
+                    Solde actuel&nbsp;: <strong>0,25&nbsp;$</strong> — pour
+                    3&nbsp;440,51&nbsp;$ déposés et 1&nbsp;215,41&nbsp;$ retirés,
+                    soit 2&nbsp;224,85&nbsp;$ de perte nette
+                  </li>
+                  <li>Drawdown maximum&nbsp;: <strong>99,92&nbsp;%</strong></li>
+                  <li>
+                    Trades&nbsp;: <strong>6&nbsp;572</strong> exécutés sur ce
+                    seul compte
+                  </li>
+                  <li>
+                    Taux de réussite (win rate)&nbsp;: environ
+                    <strong>49&nbsp;%</strong>
+                  </li>
+                  <li>
+                    Facteur de profit (profit factor)&nbsp;:
+                    <strong>0,78</strong> — sous 1, le système perd de l’argent
+                  </li>
+                  <li>
+                    Probabilité de ruine selon le Z-Score&nbsp;:
+                    <strong>99,99&nbsp;%</strong>
+                  </li>
+                  <li>Pips&nbsp;: <strong>-323&nbsp;209</strong></li>
+                  <li>
+                    Seul mois positif depuis début 2026&nbsp;: août
+                    (<strong>+60,60&nbsp;%</strong>)
+                  </li>
+                </ul>
+
+                <p>
+                  Un seul mois vert sur douze. Tout le reste rouge ou noir. Et
+                  pourtant j’ai continué à trader cette approche pendant des
+                  années. Pourquoi&nbsp;? Parce que je cherchais LA formule
+                  magique. Celle qui transformerait ce taux de réussite correct
+                  en richesse immédiate. Elle n’existe pas. Et ça m’a coûté cher
+                  en argent et en temps.
+                </p>
+              </article>
+
+              <!-- Track record 2 -->
+              <article class="record-card">
+                <h3 class="record-card__title">
+                  <a href="https://www.myfxbook.com/members/BoMatt/broke-trillionaire/11870920"
+                    >Broke to Trillionnaire</a
+                  >
+                </h3>
+
+                <p>
+                  Ancienne version encore visible. Gain total&nbsp;:
+                  <strong>-99,73&nbsp;%</strong>. Drawdown maximum&nbsp;:
+                  <strong>99,95&nbsp;%</strong>. Pips perdus&nbsp;: environ
+                  <strong>-155&nbsp;761</strong>.
+                </p>
+              </article>
+            </div>
+
+            <p>
+              Deux systèmes, deux tentatives, deux échecs complets aux mêmes
+              règles près&nbsp;: <strong>-478&nbsp;970 pips</strong> cumulés sur
+              les deux comptes, et un levier 1:500 sur de petites sommes. Ce que
+              ces graphiques disent mieux que tous mes mots ensemble&nbsp;:
+              <strong>connaître une méthode ne garantit pas la survie</strong>.
+              Savoir où mettre ses limites, oui. Mais ça, personne ne le vend
+              dans ses publicités dorées.
+            </p>
+          </div>
+        </section>
+
+        <!-- ==================================================================
+             POURQUOI TOUT AFFICHER MAINTENANT ?
+             ================================================================== -->
+        <section class="story-section" aria-labelledby="titre-pourquoi-afficher">
+          <h2 class="story-section__title" id="titre-pourquoi-afficher">
+            Pourquoi tout afficher <em>maintenant</em> ?
+          </h2>
+
+<div class="story-section__body">
+            <p>
+              Parce que j’attendais d’être millionnaire pour me montrer.
+              Finalement, j’ai compris que ma vraie valeur à partager, c’était
+              cette franchise-là. Personne d’autre dans ce milieu n’ose autant
+              de transparence. Alors voilà ce que vous avez&nbsp;: des pertes
+              totales assumées, des mois rouges partout, et quand même une
+              continuité depuis quatre ans et demi.
+            </p>
+            <p>
+              Ce site existe pour ceux qui veulent comprendre le trading AVANT
+              de se cramer. Pas après avoir perdu leur salaire. Pas en finissant
+              à 0,25&nbsp;$ comme moi sur mes track records. Mais avant. Avec
+              les bonnes règles dès le départ&nbsp;: budget fixe mensuel
+              («&nbsp;Mode Restaurant&nbsp;»), paquets de mise limités
+              («&nbsp;Trading à Paquet&nbsp;»), apprentissage patient
+              («&nbsp;Courbe Non Compressible&nbsp;»).
+            </p>
+            <blockquote class="story-pullquote">
+              Tous ceux qui vous vendent le
+              «&nbsp;avant je perdais, mais maintenant je fais des millions
+              grâce à cette méthode que je vous vends&nbsp;» ne savent pas
+              trader. Sinon, vous auriez des track records similaires sur les
+              années précédentes, et un track record positif sur le reste. Ce
+              n’est pas un hasard si aucun ne le montre.
+</blockquote>
+          </div>
+        </section>
+
+        <!-- ==================================================================
+             AUJOURD’HUI
+             ================================================================== -->
+        <section class="story-section" aria-labelledby="titre-aujourdhui">
+          <h2 class="story-section__title" id="titre-aujourdhui">
+            Aujourd’hui
+          </h2>
+
+          <div class="story-section__body">
+            <p>
+              Aujourd’hui, je suis expatrié et entrepreneur au Brésil. Marié,
+              trois enfants&nbsp;: je gère mon trading avec tout le reste. Ce
+              n’est pas évident — mais heureusement, les marchés sont fermés le
+              week-end. Il reste ce rêve qui me tient depuis tout ce temps&nbsp;:
+              être profitable et constant, et réserver le reste de mon temps à
+              ma famille. Il faut dix ans pour devenir médecin&nbsp;; j’espère
+              qu’il m’en faudra moins pour atteindre l’objectif que je vous
+              partage ici.
+            </p>
+          </div>
+        </section>
+      </div>
+
+      <!-- ====================================================================
+           CTA FINAL — LA LETTRE
+           L'id="la-lettre" sert de cible au lien « La lettre » de l'en-tête.
+           ==================================================================== -->
+      <section class="cta-final" id="la-lettre">
+<h2>S’abonner à La lettre Fortune Horizon</h2>
+        <p>
+          Chaque semaine, une brique pour devenir un meilleur trader — et
+          survivre assez longtemps pour mériter la courbe qui grimpe.
+        </p>
+        <div id="formulaire-mon-histoire"></div>
+<style type="text/css">@import url("https://assets.mlcdn.com/fonts.css?version=1798528");</style>
+    <style type="text/css">
+    /* LOADER */
+    .ml-form-embedSubmitLoad {
+      display: inline-block;
+      width: 20px;
+      height: 20px;
+    }
+
+    .g-recaptcha {
+    transform: scale(1);
+    -webkit-transform: scale(1);
+    transform-origin: 0 0;
+    -webkit-transform-origin: 0 0;
+    height: ;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0,0,0,0);
+      border: 0;
+    }
+
+    .ml-form-embedSubmitLoad:after {
+      content: " ";
+      display: block;
+      width: 11px;
+      height: 11px;
+      margin: 1px;
+      border-radius: 50%;
+      border: 4px solid #fff;
+    border-color: #14171C #14171C #14171C transparent;
+    animation: ml-form-embedSubmitLoad 1.2s linear infinite;
+    }
+    @keyframes ml-form-embedSubmitLoad {
+      0% {
+      transform: rotate(0deg);
+      }
+      100% {
+      transform: rotate(360deg);
+      }
+    }
+      #mlb2-50501931.ml-form-embedContainer {
+        box-sizing: border-box;
+        display: table;
+        margin: 0 auto;
+        position: static;
+        width: 100% !important;
+      }
+      #mlb2-50501931.ml-form-embedContainer h4,
+      #mlb2-50501931.ml-form-embedContainer p,
+      #mlb2-50501931.ml-form-embedContainer span,
+      #mlb2-50501931.ml-form-embedContainer button {
+        text-transform: none !important;
+        letter-spacing: normal !important;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper {
+        background-color: #1C2129;
+        
+        border-width: 0px;
+        border-color: transparent;
+        border-radius: 4px;
+        border-style: solid;
+        box-sizing: border-box;
+        display: inline-block !important;
+        margin: 0;
+        padding: 0;
+        position: relative;
+              }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper.embedPopup,
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper.embedDefault { width: 400px; }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper.embedForm { max-width: 400px; width: 100%; }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-align-left { text-align: left; }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-align-center { text-align: center; }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-align-default { display: table-cell !important; vertical-align: middle !important; text-align: center !important; }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-align-right { text-align: right; }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedHeader img {
+        border-top-left-radius: 4px;
+        border-top-right-radius: 4px;
+        height: auto;
+        margin: 0 auto !important;
+        max-width: 100%;
+        width: undefinedpx;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody,
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody {
+        padding: 20px 20px 0 20px;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody.ml-form-embedBodyHorizontal {
+        padding-bottom: 0;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent,
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent {
+        text-align: left;
+        margin: 0 0 20px 0;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent h4,
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent h4 {
+        color: #F5F1E8;
+        font-family: 'Playfair Display', sans-serif;
+        font-size: 28px;
+        font-weight: 400;
+        margin: 0 0 10px 0;
+        text-align: left;
+        word-break: break-word;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent p,
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent p {
+        color: #D6DAE1;
+        font-family: 'Inter', sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 20px;
+        margin: 0 0 10px 0;
+        text-align: left;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent ul,
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent ol,
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent ul,
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent ol {
+        color: #D6DAE1;
+        font-family: 'Inter', sans-serif;
+        font-size: 14px;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent ol ol,
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent ol ol {
+        list-style-type: lower-alpha;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent ol ol ol,
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent ol ol ol {
+        list-style-type: lower-roman;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent p a,
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent p a {
+        color: #000000;
+        text-decoration: underline;
+      }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-block-form .ml-field-group {
+        text-align: left!important;
+      }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-block-form .ml-field-group label {
+        margin-bottom: 5px;
+        color: #333333;
+        font-size: 14px;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-weight: bold; font-style: normal; text-decoration: none;;
+        display: inline-block;
+        line-height: 20px;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent p:last-child,
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent p:last-child {
+        margin: 0;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody form {
+        margin: 0;
+        width: 100%;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-formContent,
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow {
+        margin: 0 0 20px 0;
+        width: 100%;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow {
+        float: left;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-formContent.horozintalForm {
+        margin: 0;
+        padding: 0 0 20px 0;
+        width: 100%;
+        height: auto;
+        float: left;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow {
+        margin: 0 0 10px 0;
+        width: 100%;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow.ml-last-item {
+        margin: 0;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow.ml-formfieldHorizintal {
+        margin: 0;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input {
+        background-color: #14171C !important;
+        color: #F5F1E8 !important;
+        border-color: #E8912D;
+        border-radius: 4px !important;
+        border-style: solid !important;
+        border-width: 1px !important;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 14px !important;
+        height: auto;
+        line-height: 21px !important;
+        margin-bottom: 0;
+        margin-top: 0;
+        margin-left: 0;
+        margin-right: 0;
+        padding: 10px 10px !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+        max-width: 100% !important;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input::-webkit-input-placeholder,
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow input::-webkit-input-placeholder { color: #F5F1E8; }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input::-moz-placeholder,
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow input::-moz-placeholder { color: #F5F1E8; }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input:-ms-input-placeholder,
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow input:-ms-input-placeholder { color: #F5F1E8; }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input:-moz-placeholder,
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow input:-moz-placeholder { color: #F5F1E8; }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow textarea, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow textarea {
+        background-color: #14171C !important;
+        color: #F5F1E8 !important;
+        border-color: #E8912D;
+        border-radius: 4px !important;
+        border-style: solid !important;
+        border-width: 1px !important;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 14px !important;
+        height: auto;
+        line-height: 21px !important;
+        margin-bottom: 0;
+        margin-top: 0;
+        padding: 10px 10px !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+        max-width: 100% !important;
+      }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-label::before, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-label::before, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-label::before, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-label::before, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::before, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::before, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::before {
+          border-color: #E8912D!important;
+          background-color: #14171C!important;
+      }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input.custom-control-input[type="checkbox"]{
+        box-sizing: border-box;
+        padding: 0;
+        position: absolute;
+        z-index: -1;
+        opacity: 0;
+        margin-top: 5px;
+        margin-left: -1.5rem;
+        overflow: visible;
+      }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-label::before, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-label::before, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::before, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::before, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::before {
+        border-radius: 4px!important;
+      }
+
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow input[type=checkbox]:checked~.label-description::after, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox input[type=checkbox]:checked~.label-description::after, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-input:checked~.custom-control-label::after, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-input:checked~.custom-control-label::after, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox input[type=checkbox]:checked~.label-description::after {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3cpath fill='%23fff' d='M6.564.75l-3.59 3.612-1.538-1.55L0 4.26 2.974 7.25 8 2.193z'/%3e%3c/svg%3e");
+      }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-input:checked~.custom-control-label::after, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-input:checked~.custom-control-label::after {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%23fff'/%3e%3c/svg%3e");
+      }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-input:checked~.custom-control-label::before, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-input:checked~.custom-control-label::before, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-input:checked~.custom-control-label::before, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-input:checked~.custom-control-label::before, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox input[type=checkbox]:checked~.label-description::before, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox input[type=checkbox]:checked~.label-description::before, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow input[type=checkbox]:checked~.label-description::before  {
+          border-color: #000000!important;
+          background-color: #000000!important;
+      }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-label::before, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-label::before, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-label::after, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-label::after, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-label::before, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-label::after, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-label::before, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-label::after {
+           top: 2px;
+           box-sizing: border-box;
+      }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::before, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::after, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::before, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::after {
+           top: 0px!important;
+           box-sizing: border-box!important;
+      }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::before, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::after {
+        top: 0px!important;
+           box-sizing: border-box!important;
+      }
+
+       #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::after {
+            top: 0px!important;
+            box-sizing: border-box!important;
+            position: absolute;
+            left: -1.5rem;
+            display: block;
+            width: 1rem;
+            height: 1rem;
+            content: "";
+       }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::before {
+        top: 0px!important;
+        box-sizing: border-box!important;
+      }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .custom-control-label::before {
+          position: absolute;
+          top: 4px;
+          left: -1.5rem;
+          display: block;
+          width: 16px;
+          height: 16px;
+          pointer-events: none;
+          content: "";
+          background-color: #ffffff;
+          border: #adb5bd solid 1px;
+          border-radius: 50%;
+      }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .custom-control-label::after {
+          position: absolute;
+          top: 2px!important;
+          left: -1.5rem;
+          display: block;
+          width: 1rem;
+          height: 1rem;
+          content: "";
+      }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::before, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::before, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::before {
+          position: absolute;
+          top: 4px;
+          left: -1.5rem;
+          display: block;
+          width: 16px;
+          height: 16px;
+          pointer-events: none;
+          content: "";
+          background-color: #ffffff;
+          border: #adb5bd solid 1px;
+          border-radius: 50%;
+      }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::after {
+          position: absolute;
+          top: 0px!important;
+          left: -1.5rem;
+          display: block;
+          width: 1rem;
+          height: 1rem;
+          content: "";
+      }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::after {
+          position: absolute;
+          top: 0px!important;
+          left: -1.5rem;
+          display: block;
+          width: 1rem;
+          height: 1rem;
+          content: "";
+      }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .custom-radio .custom-control-label::after {
+          background: no-repeat 50%/50% 50%;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .custom-checkbox .custom-control-label::after, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::after, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::after, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::after {
+          background: no-repeat 50%/50% 50%;
+      }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-control, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-control {
+        position: relative;
+        display: block;
+        min-height: 1.5rem;
+        padding-left: 1.5rem;
+      }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-input, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-input, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-input, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-input {
+          position: absolute;
+          z-index: -1;
+          opacity: 0;
+          box-sizing: border-box;
+          padding: 0;
+      }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-label, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-label, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-label, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-label {
+          color: #000000;
+          font-size: 12px!important;
+          font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+          line-height: 22px;
+          margin-bottom: 0;
+          position: relative;
+          vertical-align: top;
+          font-style: normal;
+          font-weight: 700;
+      }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-select, #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-select {
+        background-color: #14171C !important;
+        color: #F5F1E8 !important;
+        border-color: #E8912D;
+        border-radius: 4px !important;
+        border-style: solid !important;
+        border-width: 1px !important;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 14px !important;
+        line-height: 20px !important;
+        margin-bottom: 0;
+        margin-top: 0;
+        padding: 10px 28px 10px 12px !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+        max-width: 100% !important;
+        height: auto;
+        display: inline-block;
+        vertical-align: middle;
+        background: url('https://assets.mlcdn.com/ml/images/default/dropdown.svg') no-repeat right .75rem center/8px 10px;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+      }
+
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow {
+        height: auto;
+        width: 100%;
+        float: left;
+      }
+      .ml-form-formContent.horozintalForm .ml-form-horizontalRow .ml-input-horizontal { width: 70%; float: left; }
+      .ml-form-formContent.horozintalForm .ml-form-horizontalRow .ml-button-horizontal { width: 30%; float: left; }
+      .ml-form-formContent.horozintalForm .ml-form-horizontalRow .ml-button-horizontal.labelsOn { padding-top: 25px;  }
+      .ml-form-formContent.horozintalForm .ml-form-horizontalRow .horizontal-fields { box-sizing: border-box; float: left; padding-right: 10px;  }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow input {
+        background-color: #14171C;
+        color: #F5F1E8;
+        border-color: #E8912D;
+        border-radius: 4px;
+        border-style: solid;
+        border-width: 1px;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 14px;
+        line-height: 20px;
+        margin-bottom: 0;
+        margin-top: 0;
+        padding: 10px 10px;
+        width: 100%;
+        box-sizing: border-box;
+        overflow-y: initial;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow button {
+        background-color: #F5A623 !important;
+        border-color: #F5A623;
+        border-style: solid;
+        border-width: 1px;
+        border-radius: 4px;
+        box-shadow: none;
+        color: #14171C !important;
+        cursor: pointer;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 14px !important;
+        font-weight: 700;
+        line-height: 20px;
+        margin: 0 !important;
+        padding: 10px !important;
+        width: 100%;
+        height: auto;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow button:hover {
+        background-color: #E8912D !important;
+        border-color: #E8912D !important;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow input[type="checkbox"] {
+        box-sizing: border-box;
+        padding: 0;
+        position: absolute;
+        z-index: -1;
+        opacity: 0;
+        margin-top: 5px;
+        margin-left: -1.5rem;
+        overflow: visible;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description {
+        color: #D6DAE1;
+        display: block;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 12px;
+        text-align: left;
+        margin-bottom: 0;
+        position: relative;
+        vertical-align: top;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow label {
+        font-weight: normal;
+        margin: 0;
+        padding: 0;
+        position: relative;
+        display: block;
+        min-height: 24px;
+        padding-left: 24px;
+
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow label a {
+        color: #D6DAE1;
+        text-decoration: underline;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow label p {
+        color: #D6DAE1 !important;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif !important;
+        font-size: 12px !important;
+        font-weight: normal !important;
+        line-height: 18px !important;
+        padding: 0 !important;
+        margin: 0 5px 0 0 !important;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow label p:last-child {
+        margin: 0;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit {
+        margin: 0 0 20px 0;
+        float: left;
+        width: 100%;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button {
+        background-color: #F5A623 !important;
+        border: none !important;
+        border-radius: 4px !important;
+        box-shadow: none !important;
+        color: #14171C !important;
+        cursor: pointer;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif !important;
+        font-size: 14px !important;
+        font-weight: 700 !important;
+        line-height: 21px !important;
+        height: auto;
+        padding: 10px !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button.loading {
+        display: none;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button:hover {
+        background-color: #E8912D !important;
+      }
+      .ml-subscribe-close {
+        width: 30px;
+        height: 30px;
+        background: url('https://assets.mlcdn.com/ml/images/default/modal_close.png') no-repeat;
+        background-size: 30px;
+        cursor: pointer;
+        margin-top: -10px;
+        margin-right: -10px;
+        position: absolute;
+        top: 0;
+        right: 0;
+      }
+      .ml-error input, .ml-error textarea, .ml-error select {
+        border-color: red!important;
+      }
+
+      .ml-error .custom-checkbox-radio-list {
+        border: 1px solid red !important;
+        border-radius: 4px;
+        padding: 10px;
+      }
+
+      .ml-error .label-description,
+      .ml-error .label-description p,
+      .ml-error .label-description p a,
+      .ml-error label:first-child {
+        color: #ff0000 !important;
+      }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow.ml-error .label-description p,
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow.ml-error .label-description p:first-letter {
+        color: #ff0000 !important;
+      }
+            @media only screen and (max-width: 400px){
+
+        .ml-form-embedWrapper.embedDefault, .ml-form-embedWrapper.embedPopup { width: 100%!important; }
+        .ml-form-formContent.horozintalForm { float: left!important; }
+        .ml-form-formContent.horozintalForm .ml-form-horizontalRow { height: auto!important; width: 100%!important; float: left!important; }
+        .ml-form-formContent.horozintalForm .ml-form-horizontalRow .ml-input-horizontal { width: 100%!important; }
+        .ml-form-formContent.horozintalForm .ml-form-horizontalRow .ml-input-horizontal > div { padding-right: 0px!important; padding-bottom: 10px; }
+        .ml-form-formContent.horozintalForm .ml-button-horizontal { width: 100%!important; }
+        .ml-form-formContent.horozintalForm .ml-button-horizontal.labelsOn { padding-top: 0px!important; }
+
+      }
+    </style>
+
+    
+  
+    
+    <style type="text/css">
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions { text-align: left; float: left; width: 100%; }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsContent {
+        margin: 0 0 15px 0;
+        text-align: left;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsContent.horizontal {
+        margin: 0 0 15px 0;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsContent h4 {
+        color: #000000;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 12px;
+        font-weight: 700;
+        line-height: 18px;
+        margin: 0 0 10px 0;
+        word-break: break-word;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsContent p {
+        color: #000000;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 12px;
+        line-height: 18px;
+        margin: 0 0 10px 0;
+      }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsContent.privacy-policy p {
+        color: #D6DAE1;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 12px;
+        line-height: 22px;
+        margin: 0 0 10px 0;
+      }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsContent.privacy-policy p a {
+        color: #D6DAE1;
+      }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsContent.privacy-policy p:last-child {
+        margin: 0;
+      }
+
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsContent p a {
+        color: #000000;
+        text-decoration: underline;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsContent p:last-child { margin: 0 0 15px 0; }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptions {
+        margin: 0;
+        padding: 0;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox {
+        margin: 0 0 10px 0;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox:last-child {
+        margin: 0;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox label {
+        font-weight: normal;
+        margin: 0;
+        padding: 0;
+        position: relative;
+        display: block;
+        min-height: 24px;
+        padding-left: 24px;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description {
+        color: #000000;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 12px;
+        line-height: 18px;
+        text-align: left;
+        margin-bottom: 0;
+        position: relative;
+        vertical-align: top;
+        font-style: normal;
+        font-weight: 700;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .description {
+        color: #000000;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 12px;
+        font-style: italic;
+        font-weight: 400;
+        line-height: 18px;
+        margin: 5px 0 0 0;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox input[type="checkbox"] {
+        box-sizing: border-box;
+        padding: 0;
+        position: absolute;
+        z-index: -1;
+        opacity: 0;
+        margin-top: 5px;
+        margin-left: -1.5rem;
+        overflow: visible;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedMailerLite-GDPR {
+        padding-bottom: 20px;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedMailerLite-GDPR p {
+        color: #000000;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 10px;
+        line-height: 14px;
+        margin: 0;
+        padding: 0;
+      }
+      #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedMailerLite-GDPR p a {
+        color: #000000;
+        text-decoration: underline;
+
+      }
+      @media (max-width: 768px) {
+        #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsContent p {
+          font-size: 12px !important;
+          line-height: 18px !important;
+        }
+        #mlb2-50501931.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedMailerLite-GDPR p {
+          font-size: 10px !important;
+          line-height: 14px !important;
+        }
+      }
+    </style>
+
+    
+    
+
+    
+    
+
+    
+
+      
+        
+        
+      
+
+      
+        
+        
+      
+
+      
+
+            
+            
+            
+            
+            
+            
+      
+
+      
+
+      
+        
+        
+         
+        
+        
+      
+
+        
+        
+        
+        
+        
+        
+      
+
+       
+
+        
+        
+        
+        
+        
+        
+        
+       
+
+
+      
+        
+        
+        
+        
+  
+
+
+
+  
+        
+        
+        
+      
+
+
+      
+    
+    
+    
+    
+    
+    
+    
+  
+
+  
+        
+        
+        
+        
+        
+      
+
+      
+        
+        
+        
+        
+        
+      
+
+      
+        
+        
+        
+        
+        
+      
+
+       
+
+        
+        
+        
+        
+       
+
+       
+        
+        
+        
+        
+      
+
+      
+        
+        
+        
+        
+        
+        
+        
+       
+
+    
+
+    
+
+
+      
+
+
+      
+
+      
+      
+
+      
+
+      
+
+
+
+
+
+    
+
+      
+    <div id="mlb2-50501931" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-50501931">
+      <div class="ml-form-align-center ">
+        <div class="ml-form-embedWrapper embedForm">
+
+          
+          
+
+          <div class="ml-form-embedBody ml-form-embedBodyDefault row-form">
+
+            <div class="ml-form-embedContent" style=" ">
+              
+                <h4>La lettre Fortune Horizon</h4>
+                <p>Une fois par semaine, vivez le parcours d'un trader de l'intérieur et servez-vous en pour ne pas répéter mes erreurs.</p>
+              
+            </div>
+
+            <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2893676/forms/208242393999213724/subscribe" data-code="" method="post" target="_blank">
+              <div class="ml-form-formContent">
+                
+
+                  
+                  <div class="ml-form-fieldRow ml-last-item">
+                    <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
+
+                      
+
+
+                      <!-- input -->
+                      <input aria-label="email" aria-required="true" type="email" class="form-control" data-inputmask="" name="fields[email]" placeholder="Email" autocomplete="email">
+                      <!-- /input -->
+
+                      <!-- textarea -->
+                      
+                      <!-- /textarea -->
+
+                      <!-- select -->
+                      
+                      <!-- /select -->
+
+                      <!-- checkboxes -->
+            
+            <!-- /checkboxes -->
+
+                      <!-- radio -->
+                      
+                      <!-- /radio -->
+
+                      <!-- countries -->
+                      
+                      <!-- /countries -->
+
+
+
+
+
+                    </div>
+                  </div>
+                
+              </div>
+
+              
+
+              <!-- Privacy policy -->
+              <div class="ml-form-embedPermissions" style="">
+                <div class="ml-form-embedPermissionsContent default privacy-policy">
+
+                  
+
+                  <p>Vous pouvez vous désinscrire à tout moment. Pour plus de détails, consultez notre politique de confidentialité.</p>
+
+                  
+                </div>
+              </div>
+              <!-- /Privacy policy -->
+
+              
+
+              
+
+              
+
+
+
+<div class="ml-form-recaptcha ml-validate-required" style="float: left;">
+                <style type="text/css">
+  .ml-form-recaptcha {
+    margin-bottom: 20px;
+  }
+
+  .ml-form-recaptcha.ml-error iframe {
+    border: solid 1px #ff0000;
+  }
+
+  @media screen and (max-width: 480px) {
+    .ml-form-recaptcha {
+      width: 220px!important
+    }
+    .g-recaptcha {
+      transform: scale(0.78);
+      -webkit-transform: scale(0.78);
+      transform-origin: 0 0;
+      -webkit-transform-origin: 0 0;
+    }
+  }
+</style>
+  <script src="https://www.google.com/recaptcha/api.js"></script>
+  <div class="g-recaptcha" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD"></div>
+</div>
+
+
+              
+              <input type="hidden" name="ml-submit" value="1">
+
+              <div class="ml-form-embedSubmit">
+                
+                  <button type="submit" class="primary">Recevoir la lettre</button>
+                
+                <button disabled="disabled" style="display: none;" type="button" class="loading">
+                  <div class="ml-form-embedSubmitLoad"></div>
+                  <span class="sr-only">Loading...</span>
+                </button>
+              </div>
+
+              
+              <input type="hidden" name="anticsrf" value="true">
+            </form>
+          </div>
+
+          <div class="ml-form-successBody row-success" style="display: none">
+
+            <div class="ml-form-successContent">
+              
+                <h4>Merci !</h4>
+                <p>Vous êtes inscrit·e. Vérifiez votre boîte mail et confirmez votre inscription pour recevoir la prochaine lettre.</p>
+              
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+  
+
+  
+  
+  <script>
+    function ml_webform_success_50501931() {
+      var $ = ml_jQuery || jQuery;
+      $('.ml-subscribe-form-50501931 .row-success').show();
+      $('.ml-subscribe-form-50501931 .row-form').hide();
+    }
+      </script>
+  
+  
+      <script src="https://groot.mailerlite.com/js/w/webforms.min.js?v6332a7a4d14b62ac7a934a2e54b967a2" type="text/javascript"></script>
+        <script>
+            fetch("https://assets.mailerlite.com/jsonp/2893676/forms/208242393999213724/takel")
+        </script>        <!-- EMPLACEMENT FORMULAIRE MAILERLITE : coller le bloc complet ici -->
+      </section>
+    </main>
+
+    <!-- ====================================================================
+         PIED DE PAGE COMMUN
+         ==================================================================== -->
+    <footer>
+      <div class="container footer-content">
+        <p>
+Fortune Horizon — Éducation financière indépendante.<br>Certifié AMF. Contenu strictement éducatif.
+        </p>
+        <p class="disclaimer">
+          ⚠️ Ce site ne constitue en aucun cas un conseil en investissement. Le trading comporte des
+          risques de perte en capital. Ne tradez jamais avec de l’argent dont vous avez besoin.
+        </p>
+        <nav class="footer-links">
+          <a href="mentions-legales.html">Mentions légales</a> ·
+          <a href="politique-confidentialite.html">Politique de confidentialité</a> ·
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
