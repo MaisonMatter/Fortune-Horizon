@@ -646,15 +646,16 @@
       <div class="container container--narrow page-body">
         <section class="page-section" aria-label="Formulaire de contact">
           <!-- Test local via Netlify deploy ou fallback mailto -->
-          <form class="contact-form" method="POST" data-netlify="true" name="contact" data-netlify-honeypot="bot-field">
+          <form class="contact-form" name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="/merci.html">
             <p class="hidden-honeypot" style="display:none;">
-              <label>Ne remplissez pas ce champ si vous êtes humain : <input name="bot-field" type="text" /></label>
+              <label for="bot-field">Ne remplissez pas ce champ si vous êtes humain :</label>
+              <input id="bot-field" name="bot-field" type="text" tabindex="-1" autocomplete="off" />
             </p>
             <label for="name">Nom</label>
-            <input type="text" id="name" name="name" required />
+            <input id="name" name="name" type="text" required autocomplete="name" />
 
             <label for="email">Email</label>
-            <input type="email" id="email" name="email" required />
+            <input id="email" name="email" type="email" required autocomplete="email" />
 
             <label for="message">Message</label>
             <textarea id="message" name="message" rows="6" required></textarea>

@@ -1,0 +1,663 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- SEO -->
+    <title>Message envoyé — Fortune Horizon</title>
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <meta name="description" content="Votre message a bien été envoyé à Fortune Horizon." />
+    <meta name="theme-color" content="#14171C" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Message envoyé — Fortune Horizon" />
+    <meta property="og:description" content="Votre message a bien été envoyé à Fortune Horizon." />
+    <meta property="og:image" content="#" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content="Fortune Horizon" />
+
+    <!-- TODO : remplacer ce favicon vide par le favicon définitif. -->
+    <link rel="icon" href="data:," />
+
+    <!-- Polices Google Fonts : Playfair Display (titres) + Inter (corps) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      crossorigin
+      href="https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgA.woff2"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,700;0,800;1,700&amp;display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ====================================================================
+         STYLES AUTONOMES DE LA PAGE
+         Aucun lien vers assets/css/style.css : la page est autoportante.
+         ==================================================================== -->
+    <style>
+      /* ====================================================================
+         01. Design tokens
+         ==================================================================== */
+      :root {
+        --fond-principal: #14171C;
+        --fond-cartes: #1C2129;
+        --texte-courant: #D6DAE1;
+        --titres-blanc: #F5F1E8;
+        --or: #F5A623;
+        --or-profond: #E8912D;
+        --or-solaire-gradient: linear-gradient(135deg, #F5A623, #FF6B1A);
+
+        /* Déclinaisons internes de la charte */
+        --texte-secondaire: #A7AFBD;
+        --bordure: rgba(214, 218, 225, 0.1);
+        --bordure-forte: rgba(214, 218, 225, 0.3);
+        --or-transparent: rgba(232, 145, 45, 0);
+        --or-arc: rgba(232, 145, 45, 0.14);
+        --fond-entete: rgba(20, 23, 28, 0.92);
+        --fond-entete-flou: rgba(20, 23, 28, 0.82);
+        --degrade-regle: linear-gradient(
+          90deg,
+          var(--or-transparent) 0%,
+          var(--or-profond) 14%,
+          var(--or-profond) 86%,
+          var(--or-transparent) 100%
+        );
+        --degrade-halo: radial-gradient(
+          circle,
+          rgba(245, 166, 35, 0.12) 0%,
+          rgba(232, 145, 45, 0.045) 36%,
+          rgba(232, 145, 45, 0) 68%
+        );
+
+        /* Typographies */
+        --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
+        --font-body: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", sans-serif;
+
+        /* Mise en page et transitions */
+        --container-max: 74rem;
+        --gutter: clamp(1.25rem, 5vw, 2.5rem);
+        --radius: 4px;
+        --ease-out: cubic-bezier(0.22, 0.61, 0.36, 1);
+        --transition-fast: 180ms var(--ease-out);
+        --transition-base: 300ms var(--ease-out);
+      }
+
+      /* ====================================================================
+         02. Reset et bases
+         ==================================================================== */
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        -webkit-text-size-adjust: 100%;
+        scroll-behavior: smooth;
+        scroll-padding-top: 6rem;
+      }
+
+      body {
+        min-width: 20rem;
+        margin: 0;
+        overflow-x: hidden;
+        background-color: var(--fond-principal);
+        color: var(--texte-courant);
+        font-family: var(--font-body);
+        font-size: 1rem;
+        font-weight: 400;
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        text-rendering: optimizeLegibility;
+      }
+
+      h1,
+      h2,
+      h3 {
+        margin: 0;
+        color: var(--titres-blanc);
+        font-family: var(--font-display);
+        font-weight: 700;
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+        text-wrap: balance;
+      }
+
+      p {
+        margin: 0;
+      }
+
+      ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      img {
+        width: auto;
+        max-width: 100%;
+        height: auto;
+      }
+
+      strong {
+        color: var(--titres-blanc);
+        font-weight: 600;
+      }
+
+      ::selection {
+        background-color: var(--or);
+        color: var(--fond-principal);
+      }
+
+      :focus-visible {
+        outline: 2px solid var(--or);
+        outline-offset: 4px;
+      }
+
+      .container {
+        width: 100%;
+        max-width: var(--container-max);
+        margin-inline: auto;
+        padding-inline: var(--gutter);
+      }
+
+      .container--narrow {
+        max-width: 54rem;
+      }
+
+      /* ====================================================================
+         03. En-tête
+         ==================================================================== */
+      body > header {
+        position: relative;
+        z-index: 50;
+        border-bottom: 1px solid var(--bordure);
+        background-color: var(--fond-entete);
+      }
+
+      @supports (
+        (backdrop-filter: blur(1rem)) or (-webkit-backdrop-filter: blur(1rem))
+      ) {
+        body > header {
+          background-color: var(--fond-entete-flou);
+          -webkit-backdrop-filter: blur(0.9rem);
+          backdrop-filter: blur(0.9rem);
+        }
+      }
+
+      body > header .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.25rem;
+        padding-block: 0.55rem 0.45rem;
+      }
+
+      .logo {
+        display: inline-flex;
+        align-items: center;
+        max-width: 100%;
+        min-height: 44px;
+        padding-block: 0.25rem;
+        color: var(--titres-blanc);
+        font-family: var(--font-display);
+        font-size: 0.98rem;
+        font-weight: 700;
+        line-height: 1.2;
+        letter-spacing: 0.15em;
+        text-decoration: none;
+        white-space: nowrap;
+        transition: color var(--transition-fast);
+      }
+
+      .logo img {
+        height: 28px;
+        width: auto;
+        display: block;
+        margin-right: 0.5rem;
+      }
+
+      .logo:hover {
+        color: var(--or);
+      }
+
+      body > header nav {
+        width: 100%;
+      }
+
+      body > header nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        column-gap: clamp(0.55rem, 2.2vw, 1.15rem);
+      }
+
+      body > header nav a {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 0.35rem 0.1rem;
+        color: var(--texte-secondaire);
+        font-size: 0.68rem;
+        font-weight: 500;
+        line-height: 1.4;
+        letter-spacing: 0.1em;
+        text-decoration: none;
+        text-transform: uppercase;
+        transition: color var(--transition-fast);
+      }
+
+      body > header nav a::after {
+        content: "";
+        position: absolute;
+        right: 0.1rem;
+        bottom: 0.55rem;
+        left: 0.1rem;
+        height: 1px;
+        background-color: var(--or);
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform var(--transition-base);
+      }
+
+      body > header nav a:hover,
+      body > header nav a:focus-visible,
+      body > header nav a.active {
+        color: var(--titres-blanc);
+      }
+
+      body > header nav a:hover::after,
+      body > header nav a:focus-visible::after,
+      body > header nav a.active::after {
+        transform: scaleX(1);
+      }
+
+      @media (min-width: 56rem) {
+        body > header {
+          position: sticky;
+          top: 0;
+        }
+
+        body > header .container {
+          flex-direction: row;
+          justify-content: space-between;
+          gap: 2rem;
+          padding-block: 0.75rem;
+        }
+
+        .logo {
+          font-size: 1.08rem;
+          letter-spacing: 0.17em;
+        }
+
+        body > header nav {
+          width: auto;
+        }
+
+        body > header nav ul {
+          flex-wrap: nowrap;
+          column-gap: clamp(1.5rem, 2.8vw, 2.5rem);
+        }
+
+        body > header nav a {
+          font-size: 0.7rem;
+          letter-spacing: 0.12em;
+        }
+      }
+
+      /* ====================================================================
+         04. Contenu principal — fond, halo et hero
+         ==================================================================== */
+      .content-page {
+        position: relative;
+        isolation: isolate;
+        overflow: hidden;
+        background-color: var(--fond-principal);
+      }
+
+      .content-page::before {
+        content: "";
+        position: absolute;
+        top: -25rem;
+        right: -20rem;
+        z-index: 0;
+        width: min(60rem, 140vw);
+        aspect-ratio: 1;
+        border-radius: 50%;
+        background: var(--degrade-halo);
+        pointer-events: none;
+      }
+
+      .content-page::after {
+        content: "";
+        position: absolute;
+        top: clamp(-22rem, -20vw, -9rem);
+        right: clamp(-28rem, -28vw, -11rem);
+        z-index: 0;
+        width: clamp(26rem, 60vw, 54rem);
+        aspect-ratio: 1;
+        border: 1px solid var(--or-arc);
+        border-radius: 50%;
+        pointer-events: none;
+      }
+
+      .content-page > .container {
+        position: relative;
+        z-index: 1;
+      }
+
+      .page-hero {
+        padding-block: clamp(3.75rem, 8.5vw, 7rem) clamp(2.75rem, 6vw, 4.5rem);
+      }
+
+      .page-hero h1 {
+        color: var(--titres-blanc);
+        font-size: clamp(2.25rem, 7vw, 5.5rem);
+        font-weight: 700;
+        line-height: 0.98;
+        letter-spacing: -0.04em;
+      }
+
+      .page-hero__lead {
+        position: relative;
+        max-width: 50rem;
+        margin-top: clamp(2rem, 4.5vw, 3rem);
+        padding-left: clamp(1.1rem, 2.5vw, 1.75rem);
+        color: var(--texte-courant);
+        font-size: clamp(1.05rem, 1.6vw, 1.25rem);
+        line-height: 1.84;
+        text-wrap: pretty;
+      }
+
+      .page-hero__lead::before {
+        content: "";
+        position: absolute;
+        top: 0.3rem;
+        bottom: 0.3rem;
+        left: 0;
+        width: 1px;
+        background: linear-gradient(
+          180deg,
+          var(--or) 0%,
+          var(--or-transparent) 100%
+        );
+      }
+
+      /* ====================================================================
+         05. Sections éditoriales
+         ==================================================================== */
+      .page-section {
+        position: relative;
+        padding-block: clamp(2.75rem, 5.5vw, 4.25rem);
+        border-top: 1px solid var(--bordure);
+      }
+
+      .page-section::before {
+        content: "";
+        position: absolute;
+        top: -1px;
+        right: 0;
+        left: 0;
+        height: 1px;
+        background: var(--degrade-regle);
+        pointer-events: none;
+      }
+
+      .content-page p a {
+        padding-block: 0.9rem;
+        color: var(--or);
+        text-decoration: underline;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 0.2em;
+        transition: color var(--transition-fast);
+      }
+
+      .content-page p a:hover,
+      .content-page p a:focus-visible {
+        color: var(--titres-blanc);
+      }
+
+      /* ====================================================================
+         06. Formulaire de contact
+         ==================================================================== */
+      .contact-form {
+        display: grid;
+        gap: 0.55rem;
+        max-width: 38rem;
+        padding: clamp(1.5rem, 3.5vw, 2.5rem);
+        border: 1px solid var(--bordure);
+        border-radius: var(--radius);
+        background-color: var(--fond-cartes);
+      }
+
+      .contact-form label {
+        margin-top: 0.65rem;
+        color: var(--titres-blanc);
+        font-size: 0.72rem;
+        font-weight: 600;
+        line-height: 1.5;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+
+      .contact-form label:first-of-type {
+        margin-top: 0;
+      }
+
+      .contact-form input,
+      .contact-form textarea {
+        width: 100%;
+        min-height: 48px;
+        padding: 0.8rem 1rem;
+        border: 1px solid var(--bordure-forte);
+        border-radius: var(--radius);
+        background-color: var(--fond-principal);
+        color: var(--texte-courant);
+        font: inherit;
+        font-size: 1rem;
+        line-height: 1.6;
+        transition: border-color var(--transition-fast);
+      }
+
+      .contact-form textarea {
+        min-height: 10rem;
+        resize: vertical;
+      }
+
+      .contact-form input:hover,
+      .contact-form textarea:hover {
+        border-color: var(--or-profond);
+      }
+
+      .contact-form input:focus-visible,
+      .contact-form textarea:focus-visible {
+        border-color: var(--or);
+        outline: 2px solid var(--or);
+        outline-offset: 2px;
+      }
+
+      .btn-primary {
+        justify-self: start;
+        min-height: 48px;
+        margin-top: 1rem;
+        padding: 0.9rem 1.5rem;
+        border: 0;
+        border-radius: var(--radius);
+        background: var(--or-solaire-gradient);
+        color: var(--fond-principal);
+        font-family: var(--font-body);
+        font-size: 0.78rem;
+        font-weight: 600;
+        line-height: 1.4;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        cursor: pointer;
+        transition:
+          transform var(--transition-fast),
+          filter var(--transition-fast);
+      }
+
+      .btn-primary:hover {
+        filter: brightness(1.06);
+        transform: translateY(-1px);
+      }
+
+      .btn-primary:active {
+        transform: translateY(0);
+      }
+
+      .btn-primary:focus-visible {
+        outline-color: var(--titres-blanc);
+      }
+
+      @media (max-width: 30rem) {
+        .btn-primary {
+          width: 100%;
+          justify-self: stretch;
+        }
+      }
+
+      /* ====================================================================
+         07. Pied de page
+         ==================================================================== */
+      body > footer {
+        padding-block: clamp(2.75rem, 5vw, 4rem);
+        border-top: 1px solid var(--bordure);
+        background-color: var(--fond-principal);
+      }
+
+      .footer-content {
+        display: grid;
+        gap: 1.1rem;
+      }
+
+      .footer-content p {
+        max-width: 58rem;
+        color: var(--titres-blanc);
+        font-size: 0.88rem;
+        font-weight: 500;
+        line-height: 1.72;
+      }
+
+      .footer-content .disclaimer {
+        color: var(--texte-secondaire);
+        font-size: 0.85rem;
+        font-weight: 400;
+        line-height: 1.75;
+      }
+
+      .footer-links {
+        margin-top: 0.35rem;
+        color: var(--texte-secondaire);
+        font-size: 0.8rem;
+        line-height: 1.75;
+      }
+
+      .footer-links a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding-inline: 0.1rem;
+        color: var(--texte-courant);
+        text-decoration: underline;
+        text-decoration-color: var(--bordure-forte);
+        text-decoration-thickness: 1px;
+        text-underline-offset: 0.25em;
+        transition:
+          color var(--transition-fast),
+          text-decoration-color var(--transition-fast);
+      }
+
+      .footer-links a:hover,
+      .footer-links a:focus-visible {
+        color: var(--or);
+        text-decoration-color: var(--or);
+      }
+
+      /* ====================================================================
+         08. Mouvement réduit
+         ==================================================================== */
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          transition-duration: 0.01ms !important;
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+        }
+      }
+    </style>
+  </head>
+
+<body>
+
+    <!-- ====================================================================
+         EN-TÊTE COMMUN
+         ==================================================================== -->
+    <header>
+      <div class="container">
+        <a href="index.html" class="logo">FORTUNE HORIZON <img src="assets/logo.png" alt="Fortune Horizon"></a>
+        <nav>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="commence-ici.html">Commencez ici</a></li>
+            <li><a href="mon-histoire.html">Mon histoire</a></li>
+            <li><a href="la-lettre.html">La lettre</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    
+    <main class="content-page">
+      <div class="container">
+        <div class="page-hero">
+          <h1>Message envoyé</h1>
+
+          <p class="page-hero__lead">
+            Votre message est bien arrivé. Je vous réponds personnellement sous
+            48&nbsp;h maximum.
+          </p>
+
+          <p style="margin-top: 2.5rem;">
+            <a href="index.html">Retour à l’accueil</a>
+          </p>
+        </div>
+      </div>
+    </main>
+<footer>
+      <div class="container footer-content">
+        <p>
+          Fortune Horizon — Éducation financière indépendante.<br>Certifié AMF. Contenu strictement éducatif.
+        </p>
+        <p class="disclaimer">
+          ⚠️ Ce site ne constitue en aucun cas un conseil en investissement. Le trading comporte des
+          risques de perte en capital. Ne tradez jamais avec de l’argent dont vous avez besoin.
+        </p>
+        <nav class="footer-links">
+          <a href="mentions-legales.html">Mentions légales</a> ·
+          <a href="politique-confidentialite.html">Politique de confidentialité</a> ·
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
